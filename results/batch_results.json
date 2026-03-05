@@ -1,0 +1,31 @@
+{
+  "processed_at": "2026-03-04T17:47:31.965485",
+  "total_images": 4,
+  "results": [
+    {
+      "filename": "invoice.png",
+      "status": "failed",
+      "error": "OCR extraction failed: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at /paddle/paddle/fluid/framework/new_executor/instruction/onednn/onednn_instruction.cc:116)\n"
+    },
+    {
+      "filename": "invoice2.png",
+      "status": "failed",
+      "error": "OCR extraction failed: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at /paddle/paddle/fluid/framework/new_executor/instruction/onednn/onednn_instruction.cc:116)\n"
+    },
+    {
+      "filename": "invoice3.png",
+      "status": "failed",
+      "error": "OCR extraction failed: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at /paddle/paddle/fluid/framework/new_executor/instruction/onednn/onednn_instruction.cc:116)\n"
+    },
+    {
+      "filename": "invoice4.png",
+      "status": "failed",
+      "error": "OCR extraction failed: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at /paddle/paddle/fluid/framework/new_executor/instruction/onednn/onednn_instruction.cc:116)\n"
+    }
+  ],
+  "summary": {
+    "successful": 0,
+    "failed": 4,
+    "skipped": 0
+  }
+}
